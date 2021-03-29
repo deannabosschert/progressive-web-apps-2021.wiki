@@ -13,19 +13,21 @@ Als er iets gefixt moet worden (feature, bugfix, refactoring, docs etc) open ik 
 Ik heb ook een aantal [templates](https://github.com/deannabosschert/progressive-web-apps-2021/issues/new/choose) gemaakt voor de issues die anderen bij mij inschieten tijdens de Peer Reviews. Die templates gebruik ik dan zelf ook wanneer ik een ander moet reviewen.
 Voor m'n to-do's gebruik ik eigenlijk geen template aangezien ik ze zo kort mogelijk wil houden; de titel zou voldoende moeten zijn.
 
-![screenshot of my issue templates](https://github.com/deannabosschert/progressive-web-apps-2021/blob/trunk/assets/img/issue_templates.png)
+![screenshot of my issue templates](https://github.com/deannabosschert/progressive-web-apps-2021/blob/trunk/assets/img/documentation/issues.png)
+
 
 ### Labels
 Ik heb labels gebruikt om overzicht te creëren betreft wat voor soorten taken ik heb; zo kan ik ook m'n planning hierop aan laten sluiten.     
 Ik doe bijvoorbeeld het liefst documentatietaken achter elkaar, of codeertaken achter elkaar. Ik heb nogal wat moeite om van focus te switchen dus dit helpt wel met prioriteren.
 
-![screenshot of my assigned labels](https://github.com/deannabosschert/progressive-web-apps-2021/blob/trunk/assets/img/labels.png)
+![screenshot of my assigned labels](https://github.com/deannabosschert/progressive-web-apps-2021/blob/trunk/assets/img/documentation/issue_labels.png)
 
 ### Milestones
 Deze assignment bestond uit een deel 'werken met enquêtedata', en een deel 'werken met conceptdata'.     
 Ik heb dan ook aparte milestones aangemaakt hiervoor zodat ik eerst het een zou afmaken voor ik aan het ander begin.
 
-![screenshot of my assigned milestones](https://github.com/deannabosschert/progressive-web-apps-2021/blob/trunk/assets/img/milestones.png)
+![screenshot of my assigned milestones](https://github.com/deannabosschert/progressive-web-apps-2021/blob/trunk/assets/img/documentation/milestones.png)
+
 
 # Branches
 Voor het adden van features maak ik een aparte branch aan met `feat/` , en als ik specifiek voor refactoren ga maak ik een branch aan met `refactor/`. Readme-updates of het uploaden van images voor de wiki/readme doe ik ook gewoon op de main branch.     
