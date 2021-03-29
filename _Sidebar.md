@@ -5,16 +5,16 @@
 * [Workflow](https://github.com/deannabosschert/progressive-web-apps-2021/wiki/Workflow)
 
 ## 🧹 Data cleaning
-* [Data-filtering](https://github.com/deannabosschert/progressive-web-apps-2021/wiki/Data-filtering)
-* [Data-cleaning](https://github.com/deannabosschert/progressive-web-apps-2021/wiki/Data-opschonen)
+* [Data-cleaning](https://github.com/deannabosschert/progressive-web-apps-2021/wiki/Data-cleaning)
 
 ### 💠 TL;DR patterns
 * [Functional Patterns](https://github.com/deannabosschert/progressive-web-apps-2021/wiki/Functional-patterns)
 
 ## &#9881;&#128221; Documentatie
 * [Functional Programming](https://github.com/deannabosschert/progressive-web-apps-2021/wiki/functional-programming)
+* [Service Worker](https://github.com/deannabosschert/progressive-web-apps-2021/wiki/Service-worker)
 * [Techstack](https://github.com/deannabosschert/progressive-web-apps-2021/wiki/Techstack)
 
 ## 📈 Evaluatie
 * [Evaluatie](https://github.com/deannabosschert/progressive-web-apps-2021/wiki/Evaluatie)
-* [Rubric PWA](https://github.com/deannabosschert/progressive-web-apps-2021/wiki/Rubric-FP)
+* [Rubric PWA](https://github.com/deannabosschert/progressive-web-apps-2021/wiki/Rubric-PWA)
