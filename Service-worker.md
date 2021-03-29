@@ -21,4 +21,12 @@ Maakt gebruik van de global data files die ik via /_data aanlever en gebruikt ku
 
 >The workbox-build module integrates into a node-based build process and can generate an entire service worker, or just generate a list of assets to precache that could be used within an existing service worker.
 
+Ik generate er dus een door middel van de 11ty SW plugin, maar in essentie doet 'ie;
 
+#### Registreren
+De browser wordt hier verteld waar de serviceworker.js-file zich bevindt
+
+```js
+```
+
+#### 
