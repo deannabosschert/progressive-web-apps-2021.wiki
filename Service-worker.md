@@ -27,6 +27,7 @@ Ik generate er dus een door middel van de 11ty SW plugin, maar in essentie doet 
 De browser wordt hier verteld waar de serviceworker.js-file zich bevindt
 
 ```js
+    navigator.serviceWorker.register('/sw.js')  
 ```
 
 #### 
