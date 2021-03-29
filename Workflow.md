@@ -41,7 +41,7 @@ Ik werk overigens in branches omdat het je forceert te focussen op het ene ding 
 # Pull Requests
 De branches merge ik met m'n main branch middels een pull request; normaal gesproken zou Netlify dan ook gelijk moeten checken of ik dan niet iets breek maar ik heb Netlify niet de goede build-commands doorgegeven dus vandaar dat je nu allemaal kruisjes ziet. Momenteel deploy ik toc via Github Pages dus maakt niet zo veel uit verder.
 
-![screenshot of my closed pull requests](https://github.com/deannabosschert/progressive-web-apps-2021/blob/trunk/assets/img/pull_requests.png)
+![screenshot of my closed pull requests](https://github.com/deannabosschert/progressive-web-apps-2021/blob/trunk/assets/img/documentation/pull-requests.png)
 
 
 # Commits
@@ -49,7 +49,7 @@ Commits probeer ik te doen volgens [deze guidelines](https://gist.github.com/bri
 Mostly betekent dat dat ik alles in tegenwoordige tijd doe, en ervoor zet waar het over gaat (`feat:`, `refactor:`, `fix:` etc.).    
 'Commit early, commit often.' --> ik probeer zo veel mogelijk single-purpose commits te doen, en zo veel mogelijk. Is ook leuk voor je graph. Is minder leuk als je commits van je backupaccount niet meegeteld worden in je graph.
 
-![screenshot of my latest commits](https://github.com/deannabosschert/progressive-web-apps-2021/blob/trunk/assets/img/commits.png)
+![screenshot of my latest commits](https://github.com/deannabosschert/progressive-web-apps-2021/blob/trunk/assets/img/documentation/commits.png)
 
 
 # Code conventions
