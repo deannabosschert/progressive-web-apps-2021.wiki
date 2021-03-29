@@ -4,22 +4,22 @@ Daarna ben ik de data gaan filteren op bruikbare data, combineren en renderen.
 
 # screenshots
 # Getten
-![screenshot of get function](https://github.com/deannabosschert/progressive-web-apps-2021/blob/trunk/_site/assets/img/documentation/photographs_get.png)
+![screenshot of get function](https://github.com/deannabosschert/progressive-web-apps-2021/blob/trunk/assets/img/documentation/codesnippets/photographs_get.png)
 
 
 # Mappen/Filteren
-![screenshot of clean function](https://github.com/deannabosschert/progressive-web-apps-2021/blob/trunk/_site/assets/img/documentation/photographs_filter.png)
+![screenshot of clean function](https://github.com/deannabosschert/progressive-web-apps-2021/blob/trunk/assets/img/documentation/codesnippets/photographs_clean.png)
 
-![screenshot of filter function](https://github.com/deannabosschert/progressive-web-apps-2021/blob/trunk/_site/assets/img/documentation/photographs_filter.png)
+![screenshot of filter function](https://github.com/deannabosschert/progressive-web-apps-2021/blob/trunk/assets/img/documentation/codesnippets/photographs_filter.png)
 
 
 
 # Combine 
-![screenshot of assemble function](https://github.com/deannabosschert/progressive-web-apps-2021/blob/trunk/_site/assets/img/documentation/photographs_assemble.png)
+![screenshot of assemble function](https://github.com/deannabosschert/progressive-web-apps-2021/blob/trunk/assets/img/documentation/codesnippets/photographs_assemble.png)
 
 # Sort
-![screenshot of sort function](https://github.com/deannabosschert/progressive-web-apps-2021/blob/trunk/_site/assets/img/documentation/photographs_sort.png)
+![screenshot of sort function](https://github.com/deannabosschert/progressive-web-apps-2021/blob/trunk/assets/img/documentation/codesnippets/photographs_sort.png)
 
 # Render
-![screenshot of render function](https://github.com/deannabosschert/progressive-web-apps-2021/blob/trunk/_site/assets/img/documentation/photographs_render.png)
+![screenshot of render function](https://github.com/deannabosschert/progressive-web-apps-2021/blob/trunk/assets/img/documentation/codesnippets/photographs_render.png)
 
