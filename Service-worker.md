@@ -30,4 +30,25 @@ De browser wordt hier verteld waar de serviceworker.js-file zich bevindt
     navigator.serviceWorker.register('/sw.js')  
 ```
 
-#### 
+#### Installeren
+```js
+self.addEventListener('install', function(event) {
+// Open cache
+// Cache bestanden
+// Bevestig of de assets gecached zijn 
+}
+```
+
+#### Ontvang en cache requests
+De SW ontvangt requests van de user en returnt cached bestanden
+```
+self.addEventListener('fetch', function(event) {
+  event.respondWith(
+    caches.match(event.request)
+      .then(function(response) {
+        // Cache hit - return response
+        if (response) {
+          return response;
+        }}))}
+
+```
