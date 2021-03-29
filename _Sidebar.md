@@ -12,7 +12,7 @@
 
 ## &#9881;&#128221; Documentatie
 * [Functional Programming](https://github.com/deannabosschert/progressive-web-apps-2021/wiki/functional-programming)
-* [Service Worker](https://github.com/deannabosschert/progressive-web-apps-2021/wiki/Service-worker)
+* [Audits en SW](https://github.com/deannabosschert/progressive-web-apps-2021/wiki/Service-worker)
 * [Techstack](https://github.com/deannabosschert/progressive-web-apps-2021/wiki/Techstack)
 
 ## 📈 Evaluatie
