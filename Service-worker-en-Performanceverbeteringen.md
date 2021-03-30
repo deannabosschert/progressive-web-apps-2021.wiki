@@ -12,13 +12,34 @@ Ik heb verschillende mogelijkheden verkend om op de volledige lighthouse-scores 
 - Ik cache de afbeeldingen zodat ze na de first view niet meer fully ingeladen hoeven worden 
 - Ik defer het inladen van de icons zodat ze niet als render-blocking optreden
 - Ik serveer m'n afbeeldingen in next-gen formats (jpeg2000!)
+- Ik heb ongebruikte CSS verwijderd
+
+Quirk: wellicht kan de 512x512-icon nog specifiek defer ingeladen worden
 
 #### Accessibility
+- Ik heb gebruik gemaakt van passende HTML-elementen voor een semantisch correcte structuur
+- Ik heb voldoende contrast toegepast tussen de elementen en hun background
+- Ik heb een `<title>`-element aan het document meegegeven
+- Ik heb een `lang`-attribuut aan het document meegegeven
+- Ik heb voor iedere afbeelding een alt-tekst benoemd
+- Aan links heb ik een passende tekst meegegeven
+
 
 #### Best Practice
+- Ik toon de afbeeldingen met de juiste aspect-ratio
+- Ik toon afbeeldingen van voldoende kwaliteit en juiste resolutie
+- Ik benoem de HTML-doctype en charset UTF8
+
 
 #### SEO
-
+- Ik heb een `<meta name="viewport">`-tag met `width` of `initial-scale` toegevoegd aan het document
+- Ik heb een `<title>`-element toegevoegd aan het document
+- Ik heb een metaomschrijving toegevoegd
+- Alle links zijn crawlable en hebben een descriptive tekst
+- Alle images hebben een alt-tekst
+- Het document heeft een valide hreflang-value
+- Ik heb een default (system) font gebruikt
+- Ik heb links voldoende grootte gegeven voor mobiele devices
 
 # Eleventy templates
 ![home template](https://github.com/deannabosschert/progressive-web-apps-2021/blob/trunk/assets/img/documentation/codesnippets/index.png)
@@ -69,3 +90,10 @@ self.addEventListener('fetch', function(event) {
         }}))}
 
 ```
+
+Verder:
+- Ik heb een maskable icon toegevoegd    
+- Mijn site bevat een passende iconenset met verschillende formats    
+- De content is passend voor de viewport
+- Er is een custom theme toegevoegd
+- De service worker heeft een aangegeven startpagina (duh)
