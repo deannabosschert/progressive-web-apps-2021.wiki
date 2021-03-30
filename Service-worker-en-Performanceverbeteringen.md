@@ -5,6 +5,21 @@
 ## Mobile
 ![lightroom audit mobile](https://github.com/deannabosschert/progressive-web-apps-2021/blob/trunk/assets/img/documentation/lightroom_audit_mobile.png)
 
+Ik heb verschillende mogelijkheden verkend om op de volledige lighthouse-scores uit te komen;
+#### Performance
+- Ik serveer afbeeldingen in een formaat passend bij de context en leg het bepalen van het meest geschikte formaat bij de browser dmv de 'srcset' en 'sizes'-properties     
+- Ik geef een width en height mee aan de afbeeldingen om layout shift te voorkomen     
+- Ik cache de afbeeldingen zodat ze na de first view niet meer fully ingeladen hoeven worden 
+- Ik defer het inladen van de icons zodat ze niet als render-blocking optreden
+- Ik serveer m'n afbeeldingen in next-gen formats (jpeg2000!)
+
+#### Accessibility
+
+#### Best Practice
+
+#### SEO
+
+
 # Eleventy templates
 ![home template](https://github.com/deannabosschert/progressive-web-apps-2021/blob/trunk/assets/img/documentation/codesnippets/index.png)
 ![detail template](https://github.com/deannabosschert/progressive-web-apps-2021/blob/trunk/assets/img/documentation/codesnippets/detail.png)
